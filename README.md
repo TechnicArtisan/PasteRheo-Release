@@ -1,2 +1,3 @@
 # PasteRheo-Release
-release of PasteRheo
+
+Official release repository for PasteRheo - A powerful clipboard manager for macOS, Windows, iOS, Android.
